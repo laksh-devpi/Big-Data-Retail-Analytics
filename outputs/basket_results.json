@@ -1,0 +1,15 @@
+{
+  "baskets": 98075,
+  "items": 90,
+  "min_support": 0.005,
+  "min_confidence": 0.3,
+  "min_lift": 1.5,
+  "frequent_itemsets": {
+    "1": 90,
+    "2": 111,
+    "3": 12
+  },
+  "rules": 123,
+  "planted_bundles_recovered": "15/15",
+  "crosscheck_top_pair_match": true
+}

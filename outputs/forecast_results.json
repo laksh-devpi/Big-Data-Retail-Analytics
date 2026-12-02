@@ -1,0 +1,40 @@
+{
+  "weeks": 104,
+  "holdout_weeks": 12,
+  "horizon_weeks": 8,
+  "best_model": "Linear Regression",
+  "comparison": {
+    "Naive (last week)": {
+      "one_step_MAPE_%": 4.885,
+      "one_step_RMSE": 651952.916,
+      "recursive_MAPE_%": NaN,
+      "recursive_RMSE": NaN
+    },
+    "4-week moving average": {
+      "one_step_MAPE_%": 6.652,
+      "one_step_RMSE": 1001267.144,
+      "recursive_MAPE_%": NaN,
+      "recursive_RMSE": NaN
+    },
+    "Linear Regression": {
+      "one_step_MAPE_%": 3.825,
+      "one_step_RMSE": 549603.418,
+      "recursive_MAPE_%": 4.465,
+      "recursive_RMSE": 687804.869
+    },
+    "Random Forest": {
+      "one_step_MAPE_%": 16.26,
+      "one_step_RMSE": 2065347.105,
+      "recursive_MAPE_%": 16.764,
+      "recursive_RMSE": 2116911.633
+    },
+    "Gradient Boosting": {
+      "one_step_MAPE_%": 11.162,
+      "one_step_RMSE": 1370956.962,
+      "recursive_MAPE_%": 13.244,
+      "recursive_RMSE": 1674336.568
+    }
+  },
+  "forecast_total_next8": 83131555.02593453,
+  "last8_actual_total": 92315230.2
+}

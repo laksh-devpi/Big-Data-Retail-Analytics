@@ -1,0 +1,5 @@
+cluster,customers,recency,frequency,monetary,total_revenue,revenue_share_pct,customer_share_pct,value_index,segment
+1,1266,10.54,51.63,425720.85,538962597.4,74.37,32.13,3.7,Champions
+0,1129,11.49,14.5,81099.02,91560790.15,12.63,28.65,1.0,Loyal regulars
+3,898,135.73,15.62,96689.7,86827346.85,11.98,22.79,-0.62,At-risk (was active)
+2,647,187.33,3.57,11417.61,7387192.55,1.02,16.42,-4.08,Lost / dormant

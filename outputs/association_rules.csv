@@ -1,0 +1,124 @@
+antecedent,consequent,support,confidence,lift,count
+Power Bank + Phone Charger,Wireless Earbuds,0.011,0.796,37.1225,1077
+Wireless Earbuds,Power Bank + Phone Charger,0.011,0.5121,37.1225,1077
+Yoga Mat + Dumbbells Set,Protein Powder,0.0078,0.8015,36.4246,763
+Protein Powder,Yoga Mat + Dumbbells Set,0.0078,0.3536,36.4246,763
+Yoga Mat + Protein Powder,Dumbbells Set,0.0078,0.8169,33.0661,763
+Dumbbells Set,Yoga Mat + Protein Powder,0.0078,0.3149,33.0661,763
+Smartphone + Phone Case,Tempered Glass,0.0113,0.8059,32.9069,1113
+Tempered Glass,Smartphone + Phone Case,0.0113,0.4634,32.9069,1113
+Moisturiser + Face Wash,Sunscreen,0.0104,0.7852,30.6814,1020
+Sunscreen,Moisturiser + Face Wash,0.0104,0.4064,30.6814,1020
+Wireless Mouse + Laptop,Laptop Bag,0.011,0.8296,30.4968,1081
+Laptop Bag,Wireless Mouse + Laptop,0.011,0.4052,30.4968,1081
+Smartphone + Tempered Glass,Phone Case,0.0113,0.847,27.2369,1113
+Phone Case,Smartphone + Tempered Glass,0.0113,0.3649,27.2369,1113
+Wireless Mouse + Laptop Bag,Laptop,0.011,0.8614,25.2322,1081
+Laptop,Wireless Mouse + Laptop Bag,0.011,0.3229,25.2322,1081
+Conditioner,Shampoo + Hair Oil,0.0102,0.3012,24.9948,998
+Shampoo + Hair Oil,Conditioner,0.0102,0.8443,24.9948,998
+Moisturiser + Sunscreen,Face Wash,0.0104,0.8327,24.7612,1020
+Face Wash,Moisturiser + Sunscreen,0.0104,0.3093,24.7612,1020
+Shampoo + Conditioner,Hair Oil,0.0102,0.8401,24.0624,998
+Laptop + Laptop Bag,Wireless Mouse,0.011,0.862,23.8962,1081
+Wireless Mouse,Laptop + Laptop Bag,0.011,0.3055,23.8962,1081
+Conditioner + Hair Oil,Shampoo,0.0102,0.8436,22.8368,998
+Wireless Earbuds + Phone Charger,Power Bank,0.011,0.8272,22.7756,1077
+Power Bank,Wireless Earbuds + Phone Charger,0.011,0.3024,22.7756,1077
+Power Bank + Wireless Earbuds,Phone Charger,0.011,0.8671,22.2458,1077
+Men T-Shirt + Jeans,Sneakers,0.014,0.6961,19.9443,1372
+Sneakers,Men T-Shirt + Jeans,0.014,0.4008,19.9443,1372
+Phone Case + Tempered Glass,Smartphone,0.0113,0.8661,18.9277,1113
+Dumbbells Set + Protein Powder,Yoga Mat,0.0078,0.8468,18.8844,763
+Tempered Glass,Phone Case,0.0131,0.535,17.2024,1285
+Phone Case,Tempered Glass,0.0131,0.4213,17.2024,1285
+Sugar 5kg,Biscuits Pack + Tea Leaves 500g,0.0283,0.5565,16.9721,2776
+Biscuits Pack + Tea Leaves 500g,Sugar 5kg,0.0283,0.8632,16.9721,2776
+Protein Powder,Dumbbells Set,0.0092,0.4175,16.8997,901
+Dumbbells Set,Protein Powder,0.0092,0.3719,16.8997,901
+Wireless Earbuds,Power Bank,0.0127,0.5906,16.261,1242
+Power Bank,Wireless Earbuds,0.0127,0.3487,16.261,1242
+Tea Leaves 500g + Sugar 5kg,Biscuits Pack,0.0283,0.8724,15.9362,2776
+Biscuits Pack,Tea Leaves 500g + Sugar 5kg,0.0283,0.517,15.9362,2776
+Curtains,Bedsheet Set + Cushion Covers,0.0148,0.4326,15.9008,1456
+Bedsheet Set + Cushion Covers,Curtains,0.0148,0.5457,15.9008,1456
+Wireless Earbuds,Phone Charger,0.0133,0.6191,15.8828,1302
+Phone Charger,Wireless Earbuds,0.0133,0.3406,15.8828,1302
+Face Wash + Sunscreen,Moisturiser,0.0104,0.8493,15.2666,1020
+Atta 10kg + Toor Dal 1kg,Salt 1kg,0.0269,0.7637,14.8493,2634
+Salt 1kg,Atta 10kg + Toor Dal 1kg,0.0269,0.5222,14.8493,2634
+Sunscreen,Face Wash,0.0122,0.4785,14.2291,1201
+Face Wash,Sunscreen,0.0122,0.3642,14.2291,1201
+Butter 500g,Packaged Milk 1L + Paneer 200g,0.0277,0.4679,13.9767,2715
+Packaged Milk 1L + Paneer 200g,Butter 500g,0.0277,0.827,13.9767,2715
+Men T-Shirt + Sneakers,Jeans,0.014,0.7708,13.9294,1372
+Laptop Bag,Laptop,0.0128,0.47,13.7684,1254
+Laptop,Laptop Bag,0.0128,0.3746,13.7684,1254
+Wireless Mouse,Laptop Bag,0.0128,0.3547,13.0394,1255
+Laptop Bag,Wireless Mouse,0.0128,0.4704,13.0394,1255
+Biscuits Pack + Sugar 5kg,Tea Leaves 500g,0.0283,0.8763,12.8825,2776
+Tea Leaves 500g,Biscuits Pack + Sugar 5kg,0.0283,0.4161,12.8825,2776
+Packaged Milk 1L + Butter 500g,Paneer 200g,0.0277,0.8426,12.5749,2715
+Paneer 200g,Packaged Milk 1L + Butter 500g,0.0277,0.4131,12.5749,2715
+Tempered Glass,Smartphone,0.0134,0.547,11.9544,1314
+Sugar 5kg,Biscuits Pack,0.0323,0.6351,11.6018,3168
+Biscuits Pack,Sugar 5kg,0.0323,0.5901,11.6018,3168
+Laptop,Wireless Mouse,0.0133,0.3892,10.7885,1303
+Wireless Mouse,Laptop,0.0133,0.3683,10.7885,1303
+Toor Dal 1kg + Basmati Rice 5kg,Sunflower Oil 1L,0.0283,0.7724,10.4752,2780
+Sunflower Oil 1L,Toor Dal 1kg + Basmati Rice 5kg,0.0283,0.3844,10.4752,2780
+Conditioner,Hair Oil,0.0121,0.3571,10.2279,1183
+Hair Oil,Conditioner,0.0121,0.3455,10.2279,1183
+Butter 500g + Paneer 200g,Packaged Milk 1L,0.0277,0.8646,10.1973,2715
+Packaged Milk 1L,Butter 500g + Paneer 200g,0.0277,0.3265,10.1973,2715
+Phone Case,Smartphone,0.0141,0.4528,9.8946,1381
+Smartphone,Phone Case,0.0141,0.3077,9.8946,1381
+Atta 10kg,Toor Dal 1kg + Salt 1kg,0.0269,0.3133,9.831,2634
+Toor Dal 1kg + Salt 1kg,Atta 10kg,0.0269,0.8426,9.831,2634
+Power Bank,Phone Charger,0.0138,0.3798,9.7445,1353
+Phone Charger,Power Bank,0.0138,0.3539,9.7445,1353
+Conditioner,Shampoo,0.0121,0.3586,9.707,1188
+Shampoo,Conditioner,0.0121,0.3279,9.707,1188
+Protein Powder,Yoga Mat,0.0095,0.4328,9.6516,934
+Sneakers + Jeans,Men T-Shirt,0.014,0.7876,9.4638,1372
+Sugar 5kg,Tea Leaves 500g,0.0324,0.6379,9.3787,3182
+Tea Leaves 500g,Sugar 5kg,0.0324,0.477,9.3787,3182
+Hair Oil,Shampoo,0.0121,0.3452,9.3449,1182
+Shampoo,Hair Oil,0.0121,0.3262,9.3449,1182
+Cushion Covers + Curtains,Bedsheet Set,0.0148,0.782,9.2947,1456
+Toor Dal 1kg + Sunflower Oil 1L,Basmati Rice 5kg,0.0283,0.8112,9.2125,2780
+Basmati Rice 5kg,Toor Dal 1kg + Sunflower Oil 1L,0.0283,0.3219,9.2125,2780
+Sneakers,Jeans,0.0178,0.5089,9.1969,1742
+Jeans,Sneakers,0.0178,0.321,9.1969,1742
+Notebook Pack,Pens Pack,0.0078,0.3946,9.0455,769
+Biscuits Pack,Tea Leaves 500g,0.0328,0.599,8.8062,3216
+Tea Leaves 500g,Biscuits Pack,0.0328,0.4821,8.8062,3216
+Sunscreen,Moisturiser,0.0125,0.488,8.773,1225
+Dumbbells Set,Yoga Mat,0.0097,0.3929,8.7617,952
+Paneer 200g,Butter 500g,0.032,0.4778,8.0749,3140
+Butter 500g,Paneer 200g,0.032,0.5411,8.0749,3140
+Pasta Sauce,Pasta 500g,0.0313,0.5473,7.7514,3071
+Pasta 500g,Pasta Sauce,0.0313,0.4435,7.7514,3071
+Salt 1kg,Atta 10kg,0.0314,0.6098,7.1151,3076
+Atta 10kg,Salt 1kg,0.0314,0.3659,7.1151,3076
+Face Wash,Moisturiser,0.0132,0.3939,7.0801,1299
+Atta 10kg + Salt 1kg,Toor Dal 1kg,0.0269,0.8563,6.6998,2634
+Bedsheet Set + Curtains,Cushion Covers,0.0148,0.8212,6.6272,1456
+Butter 500g,Packaged Milk 1L,0.0329,0.5552,6.5481,3222
+Packaged Milk 1L,Butter 500g,0.0329,0.3874,6.5481,3222
+Basmati Rice 5kg + Sunflower Oil 1L,Toor Dal 1kg,0.0283,0.8203,6.4181,2780
+Curtains,Bedsheet Set,0.0181,0.5267,6.261,1773
+Sneakers,Men T-Shirt,0.0181,0.52,6.2485,1780
+Instant Noodles 5-Pack,Namkeen Snack,0.0331,0.5816,5.9786,3248
+Namkeen Snack,Instant Noodles 5-Pack,0.0331,0.3405,5.9786,3248
+Paneer 200g,Packaged Milk 1L,0.0335,0.4995,5.8914,3283
+Packaged Milk 1L,Paneer 200g,0.0335,0.3948,5.8914,3283
+Sunflower Oil 1L,Basmati Rice 5kg,0.0346,0.4686,5.3218,3389
+Basmati Rice 5kg,Sunflower Oil 1L,0.0346,0.3924,5.3218,3389
+Salt 1kg,Toor Dal 1kg,0.0319,0.6197,4.849,3126
+Curtains,Cushion Covers,0.019,0.5532,4.4642,1862
+Jeans,Men T-Shirt,0.0201,0.3632,4.364,1971
+Sunflower Oil 1L,Toor Dal 1kg,0.0349,0.4739,3.7076,3427
+Basmati Rice 5kg,Toor Dal 1kg,0.0367,0.4167,3.2606,3599
+Atta 10kg,Toor Dal 1kg,0.0352,0.4103,3.2102,3449
+Bedsheet Set,Cushion Covers,0.0272,0.3234,2.6095,2668

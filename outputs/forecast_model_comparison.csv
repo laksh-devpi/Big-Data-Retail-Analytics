@@ -1,0 +1,6 @@
+model,one_step_MAPE_%,one_step_RMSE,recursive_MAPE_%,recursive_RMSE
+Naive (last week),4.885,651952.916,,
+4-week moving average,6.652,1001267.144,,
+Linear Regression,3.825,549603.418,4.465,687804.869
+Random Forest,16.26,2065347.105,16.764,2116911.633
+Gradient Boosting,11.162,1370956.962,13.244,1674336.568

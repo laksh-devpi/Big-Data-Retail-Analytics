@@ -1,0 +1,23 @@
+{
+  "raw_rows": 347192,
+  "duplicate_rows_removed": 693,
+  "clean_rows": 346499,
+  "invoices": 98272,
+  "customers_registered": 4000,
+  "customers_who_bought": 3940,
+  "products": 90,
+  "date_from": "2024-12-01",
+  "date_to": "2026-11-30",
+  "net_revenue": 724737926.9499999,
+  "gross_profit": 143989985.16000003,
+  "margin_pct": 19.8678694470938,
+  "avg_order_value": 7389.6296400713745,
+  "median_order_value": 2787.2999999999997,
+  "avg_items_per_invoice": 3.4450981391791995,
+  "return_rate_pct": 2.4880302684856233,
+  "rating_coverage_pct": 34.7087675024422,
+  "avg_rating": 4.00398721744994,
+  "repeat_customer_pct": 97.28426395939086,
+  "bulk_lines_qty_gt_10": 176,
+  "bulk_revenue_share_pct": 1.5569996657258565
+}
